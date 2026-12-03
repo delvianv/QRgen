@@ -1,0 +1,3 @@
+QLabel#employeeInfoLabel, QLabel#qrPreviewLabel {
+    font-size: 14pt;
+}

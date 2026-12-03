@@ -1,17 +1,13 @@
-from importlib import resources
-
 from PySide6.QtUiTools import QUiLoader
-from PySide6.QtWidgets import QApplication
+from PySide6.QtWidgets import QApplication, QWidget
 
-import qr_gen
-
-DATA = resources.files(qr_gen) / "data"
-UI = DATA / "ui"
+from qr_gen import STYLES, form, main
 
 
-def main():
+def load():
     ui_loader = QUiLoader()
     app = QApplication()
-    window = ui_loader.load(UI / "main.ui")
+    window: QWidget = main.load(ui_loader)
+    window.formScrollArea.setWidget(form.load(ui_loader))
     window.show()
     app.exec()
