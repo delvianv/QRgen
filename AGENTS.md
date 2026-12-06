@@ -9,7 +9,7 @@
 - `src/qr_gen/` - Python package.
   - `__init__.py` - package metadata/data paths via `importlib.resources`: `__version__`, `DATA = resources.files(qr_gen) / "data"`, `ICONS = DATA / "icons"`, `STYLES = DATA / "styles"`, `UI = DATA / "ui"`.
   - `__main__.py` - entrypoint: `from qr_gen import ui; ui.load()`.
-  - `ui.py` - app bootstrap: creates `QUiLoader` and `QApplication`, loads the main window via `main.load(ui_loader)`, connects Help > About to `about.load(...)`, then `show()` and `exec()`.
+  - `ui.py` - app bootstrap: creates `QUiLoader` and `QApplication`, sets app name/icon, loads the main window via `main.load(ui_loader)`, connects Help > About to `about.load(...)`, then `show()` and `exec()`.
   - `main.py` - `load(ui_loader)` loads `UI/main.ui`, initializes `window.qr_code = None`, disables Save until a QR exists, inserts the form via `form.load(ui_loader)` into `window.formScrollArea`, connects `generate/clear/save` buttons to `qr` functions, applies `STYLES/main.qss`.
   - `form.py` - `load(ui_loader)` loads `UI/form.ui` and applies `STYLES/form.qss`.
   - `about.py` - `load(ui_loader, window)` loads `UI/about.ui` as a dialog parented to the main window, sets icon/version labels, applies `STYLES/about.qss`, then `exec()`.
