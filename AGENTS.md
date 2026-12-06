@@ -10,9 +10,9 @@
   - `__init__.py` - package data paths via `importlib.resources`: `DATA = resources.files(qr_gen) / "data"`, `STYLES = DATA / "styles"`, `UI = DATA / "ui"`.
   - `__main__.py` - entrypoint: `from qr_gen import ui; ui.load()`.
   - `ui.py` - app bootstrap: creates `QUiLoader` and `QApplication`, loads the main window via `main.load(ui_loader)`, then `show()` and `exec()`.
-  - `main.py` - `load(ui_loader)` loads `UI/main.ui`, initializes `window.qr_code = None`, inserts the form via `form.load(ui_loader)` into `window.formScrollArea`, connects `generate/clear/save/print` buttons to `qr` functions, applies `STYLES/main.qss`.
+  - `main.py` - `load(ui_loader)` loads `UI/main.ui`, initializes `window.qr_code = None`, disables Save/Print until a QR exists, inserts the form via `form.load(ui_loader)` into `window.formScrollArea`, connects `generate/clear/save/print` buttons to `qr` functions, applies `STYLES/main.qss`.
   - `form.py` - `load(ui_loader)` loads `UI/form.ui` and applies `STYLES/form.qss`.
-  - `qr.py` - QR/form actions: `generate_qr(window)` reads form fields, builds a JSON payload, generates a QR with `segno`, and shows it in `window.qrPreview`; `clear_form(window)` resets form fields/preview and clears `window.qr_code`; `save_qr`/`print_qr` are stubs.
+  - `qr.py` - QR/form actions: `generate_qr(window)` reads form fields, builds a JSON payload, generates a QR with `segno`, shows it in `window.qrPreview`, and enables Save/Print; `clear_form(window)` resets form fields/preview, clears `window.qr_code`, and disables Save/Print; `save_qr`/`print_qr` are stubs.
   - `data/ui/main.ui` - main Qt Designer window loaded at runtime.
   - `data/ui/form.ui` - employee information form loaded at runtime into `main.ui`'s `formScrollArea`.
   - `data/styles/main.qss` - stylesheet for main window.

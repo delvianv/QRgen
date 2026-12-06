@@ -4,7 +4,7 @@ import json
 import segno
 from PySide6.QtCore import QDate, Qt
 from PySide6.QtGui import QPixmap
-from PySide6.QtWidgets import QLineEdit, QWidget
+from PySide6.QtWidgets import QFileDialog, QLineEdit, QWidget
 
 
 def clear_form(window: QWidget):
@@ -15,6 +15,8 @@ def clear_form(window: QWidget):
     form.employmentDateEdit.setDate(QDate(2000, 1, 1))
     window.qrPreview.setText("Complete the form and click\nGenerate QR Code")
     window.qr_code = None
+    window.saveButton.setEnabled(False)
+    window.printButton.setEnabled(False)
 
 
 def generate_qr(window: QWidget):
@@ -58,10 +60,20 @@ def generate_qr(window: QWidget):
         )
     )
 
+    window.saveButton.setEnabled(True)
+    window.printButton.setEnabled(True)
+
 
 def print_qr(window: QWidget):
     print("print qr code")
 
 
 def save_qr(window: QWidget):
-    print("save qr code")
+    form = window.formScrollArea.widget()
+    if filename := QFileDialog.getSaveFileName(
+        window,
+        "Save QR Code",
+        f"{form.firstNameEdit.text()} {form.lastNameEdit.text()}.svg",
+        "SVG Files (*.svg)",
+    )[0]:
+        window.qr_code.save(filename)
