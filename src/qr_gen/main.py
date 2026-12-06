@@ -6,6 +6,7 @@ from qr_gen import STYLES, UI, form, qr
 
 def load(ui_loader: QUiLoader) -> QWidget:
     window = ui_loader.load(UI / "main.ui")
+    window.qr_code = None
     window.formScrollArea.setWidget(form.load(ui_loader))
     window.generateButton.clicked.connect(lambda: qr.generate_qr(window))
     window.clearButton.clicked.connect(lambda: qr.clear_form(window))

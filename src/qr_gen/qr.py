@@ -2,13 +2,19 @@ import io
 import json
 
 import segno
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QDate, Qt
 from PySide6.QtGui import QPixmap
-from PySide6.QtWidgets import QWidget
+from PySide6.QtWidgets import QLineEdit, QWidget
 
 
 def clear_form(window: QWidget):
-    print("clear form")
+    form = window.formScrollArea.widget()
+    for edit in form.findChildren(QLineEdit):
+        edit.clear()
+    form.bloodGroupComboBox.setCurrentIndex(0)
+    form.employmentDateEdit.setDate(QDate(2000, 1, 1))
+    window.qrPreview.setText("Complete the form and click\nGenerate QR Code")
+    window.qr_code = None
 
 
 def generate_qr(window: QWidget):
