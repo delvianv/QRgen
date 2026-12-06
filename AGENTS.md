@@ -20,7 +20,7 @@
   - `data/styles/main.qss` - stylesheet for main window.
   - `data/styles/form.qss` - stylesheet for form widget.
   - `data/styles/about.qss` - stylesheet for About dialog.
-  - `data/icons/icon.svg` - app icon asset.
+  - `data/icons/icon.png` - app icon asset.
 
 ## Commands
 - Run app (GUI): `PYTHONPATH=src .venv/bin/python -m qr_gen` (`src/` layout; no packaging/install config checked in).

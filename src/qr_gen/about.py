@@ -8,9 +8,7 @@ from qr_gen import ICONS, STYLES, UI, __version__
 
 def load(ui_loader: QUiLoader, window: QMainWindow):
     dialog = ui_loader.load(UI / "about.ui", window)
-    icon_pixmap = QPixmap(ICONS / "icon.svg").scaledToHeight(
-        128, Qt.SmoothTransformation
-    )
+    icon_pixmap = QPixmap(ICONS / "icon.png")
     dialog.iconLabel.setPixmap(icon_pixmap)
     dialog.versionLabel.setText(__version__)
     dialog.setStyleSheet((STYLES / "about.qss").read_text())

@@ -9,7 +9,7 @@ def load():
     ui_loader = QUiLoader()
     app = QApplication()
     app.setApplicationName("Medora")
-    app.setWindowIcon(QIcon(f"{ICONS}/icon.svg"))
+    app.setWindowIcon(QIcon(f"{ICONS}/icon.png"))
     window: QMainWindow = main.load(ui_loader)
     window.actionAbout.triggered.connect(lambda: about.load(ui_loader, window))
     window.show()
