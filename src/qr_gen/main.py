@@ -11,6 +11,5 @@ def load(ui_loader: QUiLoader) -> QMainWindow:
     window.generateButton.clicked.connect(lambda: qr.generate_qr(window))
     window.clearButton.clicked.connect(lambda: qr.clear_form(window))
     window.saveButton.clicked.connect(lambda: qr.save_qr(window))
-    with open(STYLES / "main.qss") as file:
-        window.setStyleSheet(file.read())
+    window.setStyleSheet((STYLES / "main.qss").read_text())
     return window

@@ -29,7 +29,7 @@
 
 ## Gaps / verify before assuming
 - PySide6 and segno are present in `.venv/` but not declared in project files; no checked-in dependency manifest.
-- `save_qr` saves the current QR as SVG but has minimal filename/default handling and no save-error feedback; QR generation has no validation/default-date handling beyond current widget values.
+- `save_qr` saves the current QR as SVG but has minimal filename/default handling and no save-error feedback; QR generation has no validation and mostly serializes current widget values as-is (employment date uses an explicit `Unspecified` sentinel).
 - No tests, lint, format, typecheck, or CI configuration found.
 - `ui.py`/loaders do minimal error handling; `QUiLoader.load()` failures and missing resources will surface as runtime errors.
 - `src/qr_gen/__pycache__/` may contain stale `.pyc` files (e.g. old `qr`/`template` artifacts) not matching tracked sources; treat as stale.

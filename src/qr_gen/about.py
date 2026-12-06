@@ -13,6 +13,5 @@ def load(ui_loader: QUiLoader, window: QMainWindow):
     )
     dialog.iconLabel.setPixmap(icon_pixmap)
     dialog.versionLabel.setText(__version__)
-    with open(STYLES / "about.qss") as file:
-        dialog.setStyleSheet(file.read())
+    dialog.setStyleSheet((STYLES / "about.qss").read_text())
     dialog.exec()

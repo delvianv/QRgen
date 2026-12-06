@@ -6,6 +6,5 @@ from qr_gen import STYLES, UI
 
 def load(ui_loader: QUiLoader) -> QWidget:
     form = ui_loader.load(UI / "form.ui")
-    with open(STYLES / "form.qss") as file:
-        form.setStyleSheet(file.read())
+    form.setStyleSheet((STYLES / "form.qss").read_text())
     return form

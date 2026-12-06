@@ -2,9 +2,15 @@ import io
 import json
 
 import segno
-from PySide6.QtCore import QDate, Qt
+from PySide6.QtCore import Qt
 from PySide6.QtGui import QPixmap
 from PySide6.QtWidgets import QFileDialog, QLineEdit, QWidget
+
+
+def _employment_date(form: QWidget) -> str:
+    if form.employmentDateEdit.date() == form.employmentDateEdit.minimumDate():
+        return "Unspecified"
+    return form.employmentDateEdit.date().toString("yyyy/MM/dd")
 
 
 def clear_form(window: QWidget):
@@ -12,7 +18,7 @@ def clear_form(window: QWidget):
     for edit in form.findChildren(QLineEdit):
         edit.clear()
     form.bloodGroupComboBox.setCurrentIndex(0)
-    form.employmentDateEdit.setDate(QDate(2000, 1, 1))
+    form.employmentDateEdit.setDate(form.employmentDateEdit.minimumDate())
     window.qrPreview.setText("Complete the form and click\nGenerate QR Code")
     window.qr_code = None
     window.saveButton.setEnabled(False)
@@ -39,7 +45,7 @@ def generate_qr(window: QWidget):
         "Allergies": form.allergiesEdit.text(),
         "Chronic illness": form.chronicIllnessEdit.text(),
         "Chronic medicine": form.chronicMedicineEdit.text(),
-        "Employment date": form.employmentDateEdit.date().toString("yyyy/MM/dd"),
+        "Employment date": _employment_date(form),
         "Supervisor": form.supervisorEdit.text(),
         "Supervisor phone number": form.supervisorPhoneNumberEdit.text(),
         "Driver licence": form.driverLicenceEdit.text(),
