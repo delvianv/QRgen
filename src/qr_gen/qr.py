@@ -1,0 +1,61 @@
+import io
+import json
+
+import segno
+from PySide6.QtCore import Qt
+from PySide6.QtGui import QPixmap
+from PySide6.QtWidgets import QWidget
+
+
+def clear_form(window: QWidget):
+    print("clear form")
+
+
+def generate_qr(window: QWidget):
+    form = window.formScrollArea.widget()
+    employee_info = {
+        "First name": form.firstNameEdit.text(),
+        "Last name": form.lastNameEdit.text(),
+        "Nickname": form.nicknameEdit.text(),
+        "Primary language": form.primaryLanguageEdit.text(),
+        "Secondary language": form.secondaryLanguageEdit.text(),
+        "ID number": form.idNumberEdit.text(),
+        "Nationality": form.nationalityEdit.text(),
+        "Address": form.addressEdit.text(),
+        "Phone number": form.phoneNumberEdit.text(),
+        "Next of kin": form.nextOfKinEdit.text(),
+        "Next of kin phone number": form.nextOfKinPhoneNumberEdit.text(),
+        "Medical aid": form.medicalAidEdit.text(),
+        "Medical aid number": form.medicalAidNumberEdit.text(),
+        "Blood group": form.bloodGroupComboBox.currentText(),
+        "Medical devices": form.medicalDevicesEdit.text(),
+        "Allergies": form.allergiesEdit.text(),
+        "Chronic illness": form.chronicIllnessEdit.text(),
+        "Chronic medicine": form.chronicMedicineEdit.text(),
+        "Employment date": form.employmentDateEdit.date().toString("yyyy/MM/dd"),
+        "Supervisor": form.supervisorEdit.text(),
+        "Supervisor phone number": form.supervisorPhoneNumberEdit.text(),
+        "Driver licence": form.driverLicenceEdit.text(),
+        "Access": form.accessEdit.text(),
+        "Qualifications": form.qualificationsEdit.text(),
+    }
+    window.qr_code = segno.make(json.dumps(employee_info, ensure_ascii=False))
+
+    qr_bytes = io.BytesIO()
+    window.qr_code.save(qr_bytes, kind="png", scale=10)
+
+    qr_pixmap = QPixmap()
+    qr_pixmap.loadFromData(qr_bytes.getvalue())
+    window.qrPreview.setPixmap(
+        qr_pixmap.scaled(
+            window.qrPreview.size(), Qt.KeepAspectRatio, Qt.SmoothTransformation
+        )
+    )
+
+
+def print_qr(window: QWidget):
+    print("print qr code")
+
+
+def save_qr(window: QWidget):
+    print("save qr code")
