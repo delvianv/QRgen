@@ -16,7 +16,6 @@ def clear_form(window: QWidget):
     window.qrPreview.setText("Complete the form and click\nGenerate QR Code")
     window.qr_code = None
     window.saveButton.setEnabled(False)
-    window.printButton.setEnabled(False)
 
 
 def generate_qr(window: QWidget):
@@ -61,11 +60,6 @@ def generate_qr(window: QWidget):
     )
 
     window.saveButton.setEnabled(True)
-    window.printButton.setEnabled(True)
-
-
-def print_qr(window: QWidget):
-    print("print qr code")
 
 
 def save_qr(window: QWidget):
