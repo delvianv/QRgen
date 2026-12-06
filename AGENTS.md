@@ -2,8 +2,8 @@
 
 ## Repository state
 - Git repo on `dev`; remote `git@github.com:delvianv/QRgen.git`. Active local development branch (may be ahead of remote).
-- No dependency manifest, build/test/lint config, or CI are checked in. `.gitignore` ignores `.venv/`, `__pycache__/`, and `*.py[cod]`.
-- Local `.venv/` exists (Python 3.14.10) with PySide6 and segno installed; dependencies are not declared in project files.
+- `requirements.txt` pins PySide6/segno dependencies; no packaging, build, test, lint, or CI config is checked in. `.gitignore` ignores `.venv/`, `__pycache__/`, and `*.py[cod]`.
+- Local `.venv/` exists (Python 3.14.10) with PySide6 and segno installed.
 
 ## Code layout
 - `src/qr_gen/` - Python package.
@@ -28,7 +28,7 @@
 - Quick syntax check: `PYTHONPATH=src .venv/bin/python -m py_compile src/qr_gen/*.py`.
 
 ## Gaps / verify before assuming
-- PySide6 and segno are present in `.venv/` but not declared in project files; no checked-in dependency manifest.
+- `requirements.txt` lists PySide6/segno (and transitive pins), but there is no packaging metadata (`pyproject.toml`/`setup.py`) or lockfile workflow beyond that.
 - `save_qr` saves the current QR as SVG but has minimal filename/default handling and no save-error feedback; QR generation has no validation and mostly serializes current widget values as-is (employment date uses an explicit `Unspecified` sentinel).
 - No tests, lint, format, typecheck, or CI configuration found.
 - `ui.py`/loaders do minimal error handling; `QUiLoader.load()` failures and missing resources will surface as runtime errors.
