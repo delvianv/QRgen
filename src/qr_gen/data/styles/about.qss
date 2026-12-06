@@ -1,0 +1,11 @@
+QLabel {
+    qproperty-alignment: 'AlignCenter | AlignVCenter';
+}
+
+QLabel#titleLabel {
+    font-size: 14pt;
+}
+
+QLabel#copyrightLabel {
+    font-size: 10pt;
+}

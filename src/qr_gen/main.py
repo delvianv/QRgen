@@ -1,10 +1,10 @@
 from PySide6.QtUiTools import QUiLoader
-from PySide6.QtWidgets import QWidget
+from PySide6.QtWidgets import QMainWindow
 
 from qr_gen import STYLES, UI, form, qr
 
 
-def load(ui_loader: QUiLoader) -> QWidget:
+def load(ui_loader: QUiLoader) -> QMainWindow:
     window = ui_loader.load(UI / "main.ui")
     window.qr_code = None
     window.formScrollArea.setWidget(form.load(ui_loader))
