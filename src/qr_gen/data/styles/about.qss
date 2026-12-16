@@ -1,5 +1,5 @@
 QLabel {
-    qproperty-alignment: 'AlignCenter | AlignVCenter';
+    qproperty-alignment: 'AlignCenter';
 }
 
 QLabel#titleLabel {

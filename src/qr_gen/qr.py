@@ -19,9 +19,9 @@ def clear_form(window: QWidget):
         edit.clear()
     form.bloodGroupComboBox.setCurrentIndex(0)
     form.employmentDateEdit.setDate(form.employmentDateEdit.minimumDate())
-    window.qrPreview.setText("Complete the form and click\nGenerate QR Code")
+    window.qrLabel.setText("Complete the form and click\nGenerate QR Code")
     window.qr_code = None
-    window.saveButton.setEnabled(False)
+    window.saveQRbutton.setEnabled(False)
 
 
 def generate_qr(window: QWidget):
@@ -48,7 +48,7 @@ def generate_qr(window: QWidget):
         "Employment date": _employment_date(form),
         "Supervisor": form.supervisorEdit.text(),
         "Supervisor phone number": form.supervisorPhoneNumberEdit.text(),
-        "Driver licence": form.driverLicenceEdit.text(),
+        "Driving licence": form.drivingLicenceEdit.text(),
         "Access": form.accessEdit.text(),
         "Qualifications": form.qualificationsEdit.text(),
     }
@@ -59,13 +59,13 @@ def generate_qr(window: QWidget):
 
     qr_pixmap = QPixmap()
     qr_pixmap.loadFromData(qr_bytes.getvalue())
-    window.qrPreview.setPixmap(
+    window.qrLabel.setPixmap(
         qr_pixmap.scaled(
-            window.qrPreview.size(), Qt.KeepAspectRatio, Qt.SmoothTransformation
+            window.qrLabel.size(), Qt.KeepAspectRatio, Qt.SmoothTransformation
         )
     )
 
-    window.saveButton.setEnabled(True)
+    window.saveQRbutton.setEnabled(True)
 
 
 def save_qr(window: QWidget):

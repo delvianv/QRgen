@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>MainWindow</class>
- <widget class="QMainWindow" name="MainWindow">
+ <class>mainWindow</class>
+ <widget class="QMainWindow" name="mainWindow">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -47,13 +47,13 @@
         <property name="widgetResizable">
          <bool>true</bool>
         </property>
-        <widget class="QWidget" name="scrollAreaWidgetContents">
+        <widget class="QWidget" name="scrollAreaWidget">
          <property name="geometry">
           <rect>
            <x>0</x>
            <y>0</y>
            <width>643</width>
-           <height>440</height>
+           <height>464</height>
           </rect>
          </property>
         </widget>
@@ -61,11 +61,8 @@
       </item>
       <item>
        <layout class="QHBoxLayout" name="formButtonsLayout">
-        <property name="spacing">
-         <number>12</number>
-        </property>
         <item>
-         <widget class="QPushButton" name="generateButton">
+         <widget class="QPushButton" name="generateQRbutton">
           <property name="text">
            <string>Generate QR Code</string>
           </property>
@@ -75,14 +72,14 @@
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="clearButton">
+         <widget class="QPushButton" name="clearFormButton">
           <property name="text">
            <string>Clear Form</string>
           </property>
          </widget>
         </item>
         <item>
-         <spacer name="horizontalSpacer_2">
+         <spacer name="formButtonsSpacer">
           <property name="orientation">
            <enum>Qt::Orientation::Horizontal</enum>
           </property>
@@ -111,19 +108,17 @@
        </widget>
       </item>
       <item>
-       <widget class="QLabel" name="qrPreview">
+       <widget class="QLabel" name="qrLabel">
         <property name="text">
-         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Complete the form and click&lt;br/&gt;Generate QR Code&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
-        </property>
-        <property name="alignment">
-         <set>Qt::AlignmentFlag::AlignCenter</set>
+         <string>Complete the form and click
+Generate QR Code</string>
         </property>
        </widget>
       </item>
       <item>
-       <layout class="QHBoxLayout" name="qrPreviewButtonsLayout">
+       <layout class="QHBoxLayout" name="saveButtonLayout">
         <item>
-         <spacer name="horizontalSpacer">
+         <spacer name="saveButtonSpacer">
           <property name="orientation">
            <enum>Qt::Orientation::Horizontal</enum>
           </property>
@@ -136,7 +131,7 @@
          </spacer>
         </item>
         <item>
-         <widget class="QPushButton" name="saveButton">
+         <widget class="QPushButton" name="saveQRbutton">
           <property name="enabled">
            <bool>false</bool>
           </property>
@@ -160,16 +155,15 @@
      <height>24</height>
     </rect>
    </property>
-   <widget class="QMenu" name="menuHelp">
+   <widget class="QMenu" name="helpMenu">
     <property name="title">
      <string>Help</string>
     </property>
-    <addaction name="actionAbout"/>
+    <addaction name="aboutAction"/>
    </widget>
-   <addaction name="menuHelp"/>
+   <addaction name="helpMenu"/>
   </widget>
-  <widget class="QStatusBar" name="statusbar"/>
-  <action name="actionAbout">
+  <action name="aboutAction">
    <property name="text">
     <string>About Medora</string>
    </property>

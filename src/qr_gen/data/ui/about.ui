@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>Dialog</class>
- <widget class="QDialog" name="Dialog">
+ <class>aboutDialog</class>
+ <widget class="QDialog" name="aboutDialog">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -13,7 +13,7 @@
   <property name="windowTitle">
    <string>About Medora</string>
   </property>
-  <layout class="QVBoxLayout" name="verticalLayout">
+  <layout class="QVBoxLayout" name="aboutDialogLayout">
    <property name="spacing">
     <number>12</number>
    </property>
@@ -85,7 +85,7 @@
    <item>
     <widget class="QLabel" name="copyrightLabel">
      <property name="text">
-      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;© &lt;a href=&quot;https://delvianv.github.io/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;Delvian Valentine&lt;/span&gt;&lt;/a&gt; &amp;lt;https://delvianv.github.io&amp;gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;© &lt;a href=&quot;https://delvianv.github.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#0000ff;&quot;&gt;Delvian Valentine&lt;/span&gt;&lt;/a&gt; &amp;lt;https://delvianv.github.io&amp;gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
      </property>
      <property name="openExternalLinks">
       <bool>true</bool>

@@ -1,332 +1,340 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>Form</class>
- <widget class="QWidget" name="Form">
+ <class>form</class>
+ <widget class="QWidget" name="form">
   <property name="geometry">
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>400</width>
-    <height>832</height>
+    <width>363</width>
+    <height>811</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>Form</string>
   </property>
-  <layout class="QVBoxLayout" name="verticalLayout">
-   <item>
-    <layout class="QGridLayout" name="personalInformationGrid">
-     <property name="horizontalSpacing">
-      <number>12</number>
+  <layout class="QGridLayout" name="formLayout">
+   <property name="leftMargin">
+    <number>12</number>
+   </property>
+   <property name="topMargin">
+    <number>12</number>
+   </property>
+   <property name="rightMargin">
+    <number>12</number>
+   </property>
+   <property name="bottomMargin">
+    <number>12</number>
+   </property>
+   <property name="horizontalSpacing">
+    <number>12</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QLabel" name="firstNameLabel">
+     <property name="text">
+      <string>First name</string>
      </property>
-     <item row="4" column="0">
-      <widget class="QLabel" name="secondaryLanguageLabel">
-       <property name="text">
-        <string>Secondary language</string>
-       </property>
-      </widget>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="firstNameEdit"/>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="lastNameLabel">
+     <property name="text">
+      <string>Last name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLineEdit" name="lastNameEdit"/>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="nicknameLabel">
+     <property name="text">
+      <string>Nickname</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QLineEdit" name="nicknameEdit"/>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="primaryLanguageLabel">
+     <property name="text">
+      <string>Primary language</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QLineEdit" name="primaryLanguageEdit"/>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="secondaryLanguageLabel">
+     <property name="text">
+      <string>Secondary language</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QLineEdit" name="secondaryLanguageEdit"/>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="idNumberLabel">
+     <property name="text">
+      <string>ID/Passport number</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1">
+    <widget class="QLineEdit" name="idNumberEdit"/>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="nationalityLabel">
+     <property name="text">
+      <string>Nationality</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QLineEdit" name="nationalityEdit"/>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="addressLabel">
+     <property name="text">
+      <string>Address</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="1">
+    <widget class="QLineEdit" name="addressEdit"/>
+   </item>
+   <item row="8" column="0">
+    <widget class="QLabel" name="phoneNumberLabel">
+     <property name="text">
+      <string>Phone number</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="1">
+    <widget class="QLineEdit" name="phoneNumberEdit"/>
+   </item>
+   <item row="9" column="0">
+    <widget class="QLabel" name="nextOfKinLabel">
+     <property name="text">
+      <string>Next of kin</string>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="1">
+    <widget class="QLineEdit" name="nextOfKinEdit"/>
+   </item>
+   <item row="10" column="0">
+    <widget class="QLabel" name="nextOfKinPhoneNumberLabel">
+     <property name="text">
+      <string>Next of kin phone number</string>
+     </property>
+    </widget>
+   </item>
+   <item row="10" column="1">
+    <widget class="QLineEdit" name="nextOfKinPhoneNumberEdit"/>
+   </item>
+   <item row="11" column="0">
+    <widget class="QLabel" name="medicalAidLabel">
+     <property name="text">
+      <string>Medical aid</string>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="1">
+    <widget class="QLineEdit" name="medicalAidEdit"/>
+   </item>
+   <item row="12" column="0">
+    <widget class="QLabel" name="medicalAidNumberLabel">
+     <property name="text">
+      <string>Medical aid number</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="1">
+    <widget class="QLineEdit" name="medicalAidNumberEdit"/>
+   </item>
+   <item row="13" column="0">
+    <widget class="QLabel" name="bloodGroupLabel">
+     <property name="text">
+      <string>Blood group</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="0">
+    <widget class="QLabel" name="medicalDevicesLabel">
+     <property name="text">
+      <string>Medical devices</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="1">
+    <widget class="QLineEdit" name="medicalDevicesEdit"/>
+   </item>
+   <item row="15" column="0">
+    <widget class="QLabel" name="allergiesLabel">
+     <property name="text">
+      <string>Allergies</string>
+     </property>
+    </widget>
+   </item>
+   <item row="15" column="1">
+    <widget class="QLineEdit" name="allergiesEdit"/>
+   </item>
+   <item row="16" column="0">
+    <widget class="QLabel" name="chronicIllnessLabel">
+     <property name="text">
+      <string>Chronic illness</string>
+     </property>
+    </widget>
+   </item>
+   <item row="16" column="1">
+    <widget class="QLineEdit" name="chronicIllnessEdit"/>
+   </item>
+   <item row="17" column="0">
+    <widget class="QLabel" name="chronicMedicineLabel">
+     <property name="text">
+      <string>Chronic medicine</string>
+     </property>
+    </widget>
+   </item>
+   <item row="17" column="1">
+    <widget class="QLineEdit" name="chronicMedicineEdit"/>
+   </item>
+   <item row="18" column="0">
+    <widget class="QLabel" name="employmentDateLabel">
+     <property name="text">
+      <string>Employment date</string>
+     </property>
+    </widget>
+   </item>
+   <item row="19" column="0">
+    <widget class="QLabel" name="supervisorLabel">
+     <property name="text">
+      <string>Supervisor</string>
+     </property>
+    </widget>
+   </item>
+   <item row="19" column="1">
+    <widget class="QLineEdit" name="supervisorEdit"/>
+   </item>
+   <item row="20" column="0">
+    <widget class="QLabel" name="supervisorPhoneNumberLabel">
+     <property name="text">
+      <string>Supervisor phone number</string>
+     </property>
+    </widget>
+   </item>
+   <item row="20" column="1">
+    <widget class="QLineEdit" name="supervisorPhoneNumberEdit"/>
+   </item>
+   <item row="21" column="0">
+    <widget class="QLabel" name="drivingLicenceLabel">
+     <property name="text">
+      <string>Driving licence</string>
+     </property>
+    </widget>
+   </item>
+   <item row="21" column="1">
+    <widget class="QLineEdit" name="drivingLicenceEdit"/>
+   </item>
+   <item row="22" column="0">
+    <widget class="QLabel" name="accessLabel">
+     <property name="text">
+      <string>Access</string>
+     </property>
+    </widget>
+   </item>
+   <item row="22" column="1">
+    <widget class="QLineEdit" name="accessEdit"/>
+   </item>
+   <item row="23" column="0">
+    <widget class="QLabel" name="qualificationsLabel">
+     <property name="text">
+      <string>Qualifications</string>
+     </property>
+    </widget>
+   </item>
+   <item row="23" column="1">
+    <widget class="QLineEdit" name="qualificationsEdit"/>
+   </item>
+   <item row="13" column="1">
+    <widget class="QComboBox" name="bloodGroupComboBox">
+     <item>
+      <property name="text">
+       <string>Unspecified</string>
+      </property>
      </item>
-     <item row="17" column="0">
-      <widget class="QLabel" name="chronicMedicineLabel">
-       <property name="text">
-        <string>Chronic medicine</string>
-       </property>
-      </widget>
+     <item>
+      <property name="text">
+       <string>A+</string>
+      </property>
      </item>
-     <item row="15" column="1">
-      <widget class="QLineEdit" name="allergiesEdit"/>
+     <item>
+      <property name="text">
+       <string>A-</string>
+      </property>
      </item>
-     <item row="0" column="1">
-      <widget class="QLineEdit" name="firstNameEdit"/>
+     <item>
+      <property name="text">
+       <string>B+</string>
+      </property>
      </item>
-     <item row="8" column="0">
-      <widget class="QLabel" name="phoneNumberLabel">
-       <property name="text">
-        <string>Phone number</string>
-       </property>
-      </widget>
+     <item>
+      <property name="text">
+       <string>B-</string>
+      </property>
      </item>
-     <item row="7" column="1">
-      <widget class="QLineEdit" name="addressEdit"/>
+     <item>
+      <property name="text">
+       <string>AB+</string>
+      </property>
      </item>
-     <item row="18" column="0">
-      <widget class="QLabel" name="employmentDateLabel">
-       <property name="text">
-        <string>Employment date</string>
-       </property>
-      </widget>
+     <item>
+      <property name="text">
+       <string>AB-</string>
+      </property>
      </item>
-     <item row="3" column="1">
-      <widget class="QLineEdit" name="primaryLanguageEdit"/>
+     <item>
+      <property name="text">
+       <string>O+</string>
+      </property>
      </item>
-     <item row="11" column="1">
-      <widget class="QLineEdit" name="medicalAidEdit"/>
+     <item>
+      <property name="text">
+       <string>O-</string>
+      </property>
      </item>
-     <item row="2" column="1">
-      <widget class="QLineEdit" name="nicknameEdit"/>
-     </item>
-     <item row="6" column="1">
-      <widget class="QLineEdit" name="nationalityEdit"/>
-     </item>
-     <item row="15" column="0">
-      <widget class="QLabel" name="allergiesLabel">
-       <property name="text">
-        <string>Allergies</string>
-       </property>
-      </widget>
-     </item>
-     <item row="14" column="0">
-      <widget class="QLabel" name="medicalDevicesLabel">
-       <property name="text">
-        <string>Medical devices</string>
-       </property>
-      </widget>
-     </item>
-     <item row="5" column="1">
-      <widget class="QLineEdit" name="idNumberEdit"/>
-     </item>
-     <item row="14" column="1">
-      <widget class="QLineEdit" name="medicalDevicesEdit"/>
-     </item>
-     <item row="1" column="1">
-      <widget class="QLineEdit" name="lastNameEdit"/>
-     </item>
-     <item row="10" column="0">
-      <widget class="QLabel" name="nextOfKinPhoneNumberLabel">
-       <property name="text">
-        <string>Next of kin phone number</string>
-       </property>
-      </widget>
-     </item>
-     <item row="4" column="1">
-      <widget class="QLineEdit" name="secondaryLanguageEdit"/>
-     </item>
-     <item row="12" column="0">
-      <widget class="QLabel" name="medicalAidNumberLabel">
-       <property name="text">
-        <string>Medical aid number</string>
-       </property>
-      </widget>
-     </item>
-     <item row="17" column="1">
-      <widget class="QLineEdit" name="chronicMedicineEdit"/>
-     </item>
-     <item row="5" column="0">
-      <widget class="QLabel" name="idNumberLabel">
-       <property name="text">
-        <string>ID/Passport number</string>
-       </property>
-      </widget>
-     </item>
-     <item row="3" column="0">
-      <widget class="QLabel" name="primaryLanguageLabel">
-       <property name="text">
-        <string>Primary language</string>
-       </property>
-      </widget>
-     </item>
-     <item row="10" column="1">
-      <widget class="QLineEdit" name="nextOfKinPhoneNumberEdit"/>
-     </item>
-     <item row="0" column="0">
-      <widget class="QLabel" name="firstNameLabel">
-       <property name="text">
-        <string>First name</string>
-       </property>
-      </widget>
-     </item>
-     <item row="12" column="1">
-      <widget class="QLineEdit" name="medicalAidNumberEdit"/>
-     </item>
-     <item row="7" column="0">
-      <widget class="QLabel" name="addressLabel">
-       <property name="text">
-        <string>Address</string>
-       </property>
-      </widget>
-     </item>
-     <item row="9" column="1">
-      <widget class="QLineEdit" name="nextOfKinEdit"/>
-     </item>
-     <item row="16" column="1">
-      <widget class="QLineEdit" name="chronicIllnessEdit"/>
-     </item>
-     <item row="8" column="1">
-      <widget class="QLineEdit" name="phoneNumberEdit"/>
-     </item>
-     <item row="16" column="0">
-      <widget class="QLabel" name="chronicIllnessLabel">
-       <property name="text">
-        <string>Chronic illness</string>
-       </property>
-      </widget>
-     </item>
-     <item row="13" column="0">
-      <widget class="QLabel" name="bloodGroupLabel">
-       <property name="text">
-        <string>Blood group</string>
-       </property>
-      </widget>
-     </item>
-     <item row="11" column="0">
-      <widget class="QLabel" name="medicalAidLabel">
-       <property name="text">
-        <string>Medical aid</string>
-       </property>
-      </widget>
-     </item>
-     <item row="9" column="0">
-      <widget class="QLabel" name="nextOfKinLabel">
-       <property name="text">
-        <string>Next of kin</string>
-       </property>
-      </widget>
-     </item>
-     <item row="2" column="0">
-      <widget class="QLabel" name="nicknameLabel">
-       <property name="text">
-        <string>Nickname</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="0">
-      <widget class="QLabel" name="lastNameLabel">
-       <property name="text">
-        <string>Last name</string>
-       </property>
-      </widget>
-     </item>
-     <item row="6" column="0">
-      <widget class="QLabel" name="nationalityLabel">
-       <property name="text">
-        <string>Nationality</string>
-       </property>
-      </widget>
-     </item>
-     <item row="13" column="1">
-      <widget class="QComboBox" name="bloodGroupComboBox">
-       <item>
-        <property name="text">
-         <string>Unspecified</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>A+</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>A-</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>B+</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>B-</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>AB+</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>AB-</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>O+</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>O-</string>
-        </property>
-       </item>
-      </widget>
-     </item>
-     <item row="18" column="1">
-      <widget class="QDateEdit" name="employmentDateEdit">
-       <property name="specialValueText">
-        <string>Unspecified</string>
-       </property>
-       <property name="minimumDate">
-        <date>
-         <year>1900</year>
-         <month>1</month>
-         <day>1</day>
-        </date>
-       </property>
-       <property name="calendarPopup">
-        <bool>true</bool>
-       </property>
-       <property name="date">
-        <date>
-         <year>1900</year>
-         <month>1</month>
-         <day>1</day>
-        </date>
-       </property>
-      </widget>
-     </item>
-     <item row="19" column="0">
-      <widget class="QLabel" name="supervisorLabel">
-       <property name="text">
-        <string>Supervisor</string>
-       </property>
-      </widget>
-     </item>
-     <item row="19" column="1">
-      <widget class="QLineEdit" name="supervisorEdit"/>
-     </item>
-     <item row="20" column="0">
-      <widget class="QLabel" name="supervisorPhoneNumberLabel">
-       <property name="text">
-        <string>Supervisor phone number</string>
-       </property>
-      </widget>
-     </item>
-     <item row="20" column="1">
-      <widget class="QLineEdit" name="supervisorPhoneNumberEdit"/>
-     </item>
-     <item row="21" column="0">
-      <widget class="QLabel" name="driverLicenceLabel">
-       <property name="text">
-        <string>Driver licence</string>
-       </property>
-      </widget>
-     </item>
-     <item row="21" column="1">
-      <widget class="QLineEdit" name="driverLicenceEdit"/>
-     </item>
-     <item row="22" column="0">
-      <widget class="QLabel" name="accessLabel">
-       <property name="text">
-        <string>Access</string>
-       </property>
-      </widget>
-     </item>
-     <item row="22" column="1">
-      <widget class="QLineEdit" name="accessEdit"/>
-     </item>
-     <item row="23" column="0">
-      <widget class="QLabel" name="qualificationsLabel">
-       <property name="text">
-        <string>Qualifications</string>
-       </property>
-      </widget>
-     </item>
-     <item row="23" column="1">
-      <widget class="QLineEdit" name="qualificationsEdit"/>
-     </item>
-    </layout>
+    </widget>
+   </item>
+   <item row="18" column="1">
+    <widget class="QDateEdit" name="employmentDateEdit">
+     <property name="specialValueText">
+      <string>Unspecified</string>
+     </property>
+     <property name="minimumDate">
+      <date>
+       <year>1900</year>
+       <month>1</month>
+       <day>1</day>
+      </date>
+     </property>
+     <property name="calendarPopup">
+      <bool>true</bool>
+     </property>
+     <property name="date">
+      <date>
+       <year>1900</year>
+       <month>1</month>
+       <day>1</day>
+      </date>
+     </property>
+    </widget>
    </item>
   </layout>
  </widget>
@@ -352,7 +360,7 @@
   <tabstop>employmentDateEdit</tabstop>
   <tabstop>supervisorEdit</tabstop>
   <tabstop>supervisorPhoneNumberEdit</tabstop>
-  <tabstop>driverLicenceEdit</tabstop>
+  <tabstop>drivingLicenceEdit</tabstop>
   <tabstop>accessEdit</tabstop>
   <tabstop>qualificationsEdit</tabstop>
  </tabstops>
